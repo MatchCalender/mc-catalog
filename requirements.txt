@@ -1,3 +1,7 @@
 fastapi
 uvicorn[standard]
+sqlalchemy>=2
+psycopg[binary]>=3
+alembic
+pydantic-settings
 mc-contracts @ https://github.com/MatchCalender/mc-contracts/releases/download/v0.1.0/mc_contracts-0.1.0-py3-none-any.whl
