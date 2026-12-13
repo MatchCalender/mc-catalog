@@ -1,5 +1,7 @@
 from fastapi import FastAPI
 
+from app.api import sports
+
 app = FastAPI(title='mc-catalog')
 
 
@@ -8,9 +10,4 @@ def health():
     return {'status': 'ok'}
 
 
-@app.get('/v1/sports')
-def sports():
-    return [
-        {'slug': 'football', 'name': 'Football'},
-        {'slug': 'hockey', 'name': 'Hockey'},
-    ]
+app.include_router(sports.router, prefix='/v1')
