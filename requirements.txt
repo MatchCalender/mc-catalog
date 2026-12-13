@@ -1,2 +1,3 @@
 fastapi
 uvicorn[standard]
+mc-contracts @ https://github.com/MatchCalender/mc-contracts/releases/download/v0.1.0/mc_contracts-0.1.0-py3-none-any.whl
